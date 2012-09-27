@@ -4,7 +4,7 @@
 <tr><td> HTML </td><td> jqscriptcdngoogle </td><td> script tag using Google's CDN </td></tr>
 <tr><td> HTML </td><td> jqscriptcdnms </td><td> script tag using Microsoft's CDN </td></tr>
 <tr><td> HTML </td><td> jqscriptmin </td><td> script tag and $(document).ready() shortcut </td></tr>
-<tr><td> HTML </td><td> jqscriptuicdngoogle </td><td> script tag for jQuery UI 1.7.2 using Google's CDN </td></tr>
+<tr><td> HTML </td><td> jqscriptuicdngoogle </td><td> script tag for jQuery UI using Google's CDN </td></tr>
 <tr><td> HTML </td><td> jqscriptvalidatecdnms </td><td> script tag for jQuery validation plugin using Microsoft's CDN </td></tr>
 <tr><td> JavaScript </td><td> func </td><td> javascript: anonymous function </td></tr>
 <tr><td> JavaScript </td><td> jqafter </td><td> Insert content after each of the matched elements. </td></tr>
