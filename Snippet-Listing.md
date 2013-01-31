@@ -1,5 +1,8 @@
-<table><tbody>
-
+<table>
+<thead>
+<tr><th>Type</th><th>Shortcut</th><th>Title</th></tr>
+</thead>
+<tbody>
 <tr><td>HTML</td><td>jq</td><td>script tag and $(document).ready() shortcut</td></tr>
 <tr><td>HTML</td><td>jqScript</td><td>script tag with jQuery src</td></tr>
 <tr><td>HTML</td><td>jqScriptCdnGoogle</td><td>script tag using Google's CDN</td></tr>
@@ -133,4 +136,5 @@
 <tr><td>JavaScript</td><td>jqWrap</td><td>Wrap each matched element with the specified HTML content.</td></tr>
 <tr><td>JavaScript</td><td>jqWrapAll</td><td>Wrap all the elements in the matched set into a single wrapper element.</td></tr>
 <tr><td>JavaScript</td><td>jqWrapInner</td><td>Wrap the inner child contents of each matched element (including text nodes) with an HTML structure.</td></tr>
-</tbody></table>
+</tbody>
+</table>
