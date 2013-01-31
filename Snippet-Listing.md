@@ -1,4 +1,5 @@
-<table><tbody><tr><th> Type </th><th> Shortcut </th><th> Title </th></tr>
+<table><tbody>
+<tr><th> Type </th><th> Shortcut </th><th> Title </th></tr>
 <tr><td> HTML </td><td> jq </td><td> script tag and $(document).ready() shortcut </td></tr>
 <tr><td> HTML </td><td> jqscript </td><td> script tag with jQuery src </td></tr>
 <tr><td> HTML </td><td> jqscriptcdngoogle </td><td> script tag using Google's CDN </td></tr>
@@ -129,4 +130,5 @@
 <tr><td> JavaScript </td><td> jqwidthset </td><td> Sets the width of the first matched element. </td></tr>
 <tr><td> JavaScript </td><td> jqwrap </td><td> Wrap each matched element with the specified HTML content. </td></tr>
 <tr><td> JavaScript </td><td> jqwrapall </td><td> Wrap all the elements in the matched set into a single wrapper element. </td></tr>
-<tr><td> JavaScript </td><td> jqwrapinner </td><td> Wrap the inner child contents of each matched element (including text nodes) with an HTML structure. </td></tr></tbody></table>
+<tr><td> JavaScript </td><td> jqwrapinner </td><td> Wrap the inner child contents of each matched element (including text nodes) with an HTML structure. </td></tr>
+</tbody></table>
