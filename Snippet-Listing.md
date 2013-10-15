@@ -83,7 +83,7 @@
 <tr><td>JavaScript</td><td>jqMouseOut</td><td>mouseout()</td></tr>
 <tr><td>JavaScript</td><td>jqMouseOver</td><td>mouseover()</td></tr>
 <tr><td>JavaScript</td><td>jqMouseUp</td><td>mouseup()</td></tr>
-<tr><td>JavaScript</td><td>jqNamespace</td><td>jQuery: namespace template)</td></tr>
+<tr><td>JavaScript</td><td>jqNamespace</td><td>namespace template</td></tr>
 <tr><td>JavaScript</td><td>jqOffset</td><td>Get the current offset of the first matched element, in pixels, relative to the document.</td></tr>
 <tr><td>JavaScript</td><td>jqOffsetParent</td><td>Returns a jQuery collection with the positioned parent of the first matched element.</td></tr>
 <tr><td>JavaScript</td><td>jqOne</td><td>one(eventName, function)</td></tr>
