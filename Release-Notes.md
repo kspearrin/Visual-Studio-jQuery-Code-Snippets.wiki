@@ -1,3 +1,11 @@
+**v1.4**
+- Updated all snippets to have helpful descriptions and tooltips from latest jQuery docs
+- More uniform formatting and spacing throughout snippets
+- Added `jqMap` and `jqEach` (thanks @grahampcharles), `jqDataSetObj`, `jqOn`, `jqSlideToggle`, `jqSlideToggleFull`
+- Renamed `jqClassToggleFn` -> `jqClassToggleSwitch`, `jqToggleVis*` -> `jqToggle*`, `jqOffset` -> `jqOffsetGet`
+- Removed `jqLive`, `jqToggleMore`, `jqUnbindFn`
+- Various other code cleanup and bug fixes with snippets 
+
 **v1.3**
 - Added VSIX extension for easy installation to Visual Studio (thanks @madskristensen!).
 - Added `jqNamespace` snippet.
