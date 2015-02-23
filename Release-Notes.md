@@ -1,3 +1,9 @@
+**v1.5**
+- Added VS 2015 support. Thanks @madskristensen!
+- Upgraded project files to VS 2013.
+- Updated HTML snippet default library versions to latest.
+- Added wrapping quotes to `jqWrap*` snippets.
+
 **v1.4**
 - Updated all snippets to have helpful descriptions and tooltips from latest jQuery docs
 - More uniform formatting and spacing throughout snippets
