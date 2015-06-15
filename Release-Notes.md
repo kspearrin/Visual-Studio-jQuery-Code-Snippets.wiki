@@ -1,4 +1,4 @@
-**v1.5**
+**v1.5.0**
 - Added VS 2015 support. Thanks @madskristensen!
 - Upgraded project files to VS 2013.
 - Updated HTML snippet default library versions to latest.
