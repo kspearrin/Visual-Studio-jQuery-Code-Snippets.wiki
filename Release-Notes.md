@@ -1,3 +1,8 @@
+**v1.6.0**
+- Added `jqOff`, `jqOffSel`, and `jqOnSel` snippets. Thanks @everettcaleb!
+- Removed `type="text/javascript"` from all script tags in HTML snippets.
+- Updated HTML snippet default library versions to latest.
+
 **v1.5.0**
 - Added VS 2015 support. Thanks @madskristensen!
 - Upgraded project files to VS 2013.
