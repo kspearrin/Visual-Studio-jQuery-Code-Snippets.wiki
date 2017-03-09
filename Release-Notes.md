@@ -1,3 +1,6 @@
+**v1.7.0**
+- Added VS 2017 support.
+
 **v1.6.0**
 - Added `jqOff`, `jqOffSel`, and `jqOnSel` snippets. Thanks @everettcaleb!
 - Removed `type="text/javascript"` from all script tags in HTML snippets.
