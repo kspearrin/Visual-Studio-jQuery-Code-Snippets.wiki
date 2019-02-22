@@ -1,3 +1,6 @@
+**v1.8.0**
+- Added VS 2019 support.
+
 **v1.7.0**
 - Added VS 2017 support.
 
